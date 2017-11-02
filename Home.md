@@ -1,0 +1,1 @@
+This wiki page should contain all related information for local development and deployment of this Django app.
