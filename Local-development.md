@@ -14,7 +14,7 @@ cd django-clock
 Next build the `web` (django) and `db` (postgres) containers:
 
 ```bash
-docker-compose build
+make build
 ```
 
 Run all database migrations to create the needed database scheme.
